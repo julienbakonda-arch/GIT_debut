@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Revue Universitaire - Université du Lac Tanganyika</title>
+    
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <!-- ========== HEADER / EN-TÊTE ========== -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <!-- SECTION LOGO -->
+                <div class="logo-section">
+                    <div class="logo-placeholder">ULT</div>
+                    <!-- INSTRUCTION: Remplacer par:
+                         <img src="e:\talent git\SITE A HEBRGER SUR GIT\images\logo-ult.png" 
+                              alt="Logo ULT" style="width:80px; height:80px;">
+                    -->
+                </div>
+                <!-- SECTION TEXTE -->
+                <div class="header-text">
+                    <h1>📚 Revue Universitaire</h1>
+                    <p class="subtitle">Université du Lac Tanganyika - Campus Kigobe, Bujumbura, Burundi</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ========== NAVIGATION ========== -->
+    <nav>
+        <ul>
+            <li><a href="#accueil">Accueil</a></li>
+            <li><a href="#articles">Articles</a></li>
+            <li><a href="#about">À Propos</a></li>
+            <li><a href="#soumettre">Soumettre</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- ========== SECTION HÉRO ========== -->
+    <section class="hero" id="accueil">
+        <div class="container">
+            <h2>Bienvenue à la Revue Universitaire</h2>
+            <p>Plateforme de publication des recherches et travaux académiques de qualité</p>
+            <button class="btn" onclick="scrollToArticles()">Découvrir les Articles</button>
+        </div>
+    </section>
+
+    <!-- ========== SECTION ARTICLES ========== -->
+    <section class="section" id="articles">
+        <div class="container">
+            <h2>Articles Récents</h2>
+            <div class="articles-grid" id="articlesContainer">
+                <!-- Les articles seront générés par JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== SECTION À PROPOS ========== -->
+    <section class="section about-section" id="about">
+        <div class="container">
+            <h2>À Propos de Nous</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Notre Mission</h3>
+                    <p>La Revue Universitaire de l'Université du Lac Tanganyika est dédiée à la promotion de la recherche académique de haut niveau et à la diffusion du savoir scientifique.</p>
+                    <p><strong>Localisation:</strong> Campus Kigobe, Bujumbura, Burundi</p>
+                    <p>Nous accueillons les contributions de chercheurs du monde entier dans les domaines de :</p>
+                    <ul>
+                        <li>Sciences Sociales</li>
+                        <li>Sciences Naturelles</li>
+                        <li>Technologie et Informatique</li>
+                        <li>Humanités et Lettres</li>
+                        <li>Études du Lac Tanganyika</li>
+                    </ul>
+                </div>
+                <div class="about-image">🎓</div>
+                <!-- INSTRUCTION: Remplacer par:
+                     <img src="e:\talent git\SITE A HEBRGER SUR GIT\images\campus-kigobe.jpg" 
+                          alt="Campus Kigobe Bujumbura" 
+                          style="width:100%; height:300px; border-radius:8px; object-fit:cover;">
+                -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== SECTION SOUMETTRE ========== -->
+    <section class="section" id="soumettre">
+        <div class="container">
+            <h2>Soumettre un Article</h2>
+            <form id="submitForm">
+                <div class="form-group">
+                    <label for="titre">Titre de l'article</label>
+                    <input type="text" id="titre" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="auteur">Auteur</label>
+                    <input type="text" id="auteur" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="domaine">Domaine</label>
+                    <select id="domaine" required>
+                        <option value="">Sélectionner un domaine</option>
+                        <option value="Sciences Sociales">Sciences Sociales</option>
+                        <option value="Sciences Naturelles">Sciences Naturelles</option>
+                        <option value="Technologie">Technologie et Informatique</option>
+                        <option value="Humanités">Humanités et Lettres</option>
+                        <option value="Lac Tanganyika">Études du Lac Tanganyika</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="resume">Résumé</label>
+                    <textarea id="resume" required rows="5"></textarea>
+                </div>
+
+                <button type="submit" class="btn">Soumettre</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- ========== SECTION CONTACT ========== -->
+    <section class="section" id="contact">
+        <div class="container">
+            <h2>Nous Contacter</h2>
+            <div style="max-width: 600px; margin: 0 auto; text-align: center;">
+                <p><strong style="color: var(--couleur-vert-primaire);">📧 Email:</strong> revue@ultanganyika.edu</p>
+                <p><strong style="color: var(--couleur-vert-primaire);">📞 Téléphone:</strong> +257 (XX) XXX-XXXX</p>
+                <p><strong style="color: var(--couleur-vert-primaire);">📍 Adresse:</strong> Campus Kigobe, Bujumbura, Burundi</p>
+                <p style="margin-top: 30px;">
+                    <a href="#" style="color: var(--couleur-bleu-lac); text-decoration: none; margin: 0 10px; font-weight: bold;">Facebook</a>
+                    <a href="#" style="color: var(--couleur-bleu-lac); text-decoration: none; margin: 0 10px; font-weight: bold;">Twitter</a>
+                    <a href="#" style="color: var(--couleur-bleu-lac); text-decoration: none; margin: 0 10px; font-weight: bold;">LinkedIn</a>
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>À Propos</h4>
+                <ul>
+                    <li><a href="#">Qui Sommes-Nous</a></li>
+                    <li><a href="#">Politique de Confidentialité</a></li>
+                    <li><a href="#">Conditions d'Utilisation</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Ressources</h4>
+                <ul>
+                    <li><a href="#">Directives de Publication</a></li>
+                    <li><a href="#">Éthique de la Recherche</a></li>
+                    <li><a href="#">Archives</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Liens Utiles</h4>
+                <ul>
+                    <li><a href="#">Portail Universitaire</a></li>
+                    <li><a href="#">Bibliothèque Numérique</a></li>
+                    <li><a href="#">Support</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Revue Universitaire - Université du Lac Tanganyika, Campus Kigobe, Bujumbura, Burundi. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script>
+        // ========== DONNÉES DES ARTICLES ==========
+        const articles = [
+            {
+                id: 1,
+                titre: "Impact de l'Intelligence Artificielle en Éducation",
+                auteur: "Dr. Jean Dupont",
+                domaine: "Technologie",
+                date: "15 novembre 2025",
+                resume: "Étude approfondie sur l'utilisation de l'IA pour améliorer les méthodes pédagogiques."
+            },
+            {
+                id: 2,
+                titre: "Développement Durable en Afrique de l'Est",
+                auteur: "Prof. Marie Kimani",
+                domaine: "Sciences Sociales",
+                date: "12 novembre 2025",
+                resume: "Analyse des stratégies de développement durable dans la région du Lac Tanganyika."
+            },
+            {
+                id: 3,
+                titre: "Biodiversité Aquatique du Lac Tanganyika",
+                auteur: "Dr. Pierre Lwana",
+                domaine: "Sciences Naturelles",
+                date: "10 novembre 2025",
+                resume: "Recherche sur la conservation des espèces endémiques du Lac Tanganyika."
+            },
+            {
+                id: 4,
+                titre: "Littérature Swahili Contemporaine",
+                auteur: "Prof. Amina Hassan",
+                domaine: "Humanités",
+                date: "8 novembre 2025",
+                resume: "Analyse des tendances littéraires modernes dans la littérature Swahili."
+            },
+            {
+                id: 5,
+                titre: "Économie Numérique et Fintech en Afrique",
+                auteur: "Dr. Michel Tanzala",
+                domaine: "Sciences Sociales",
+                date: "5 novembre 2025",
+                resume: "Étude sur le potentiel des services financiers numériques."
+            },
+            {
+                id: 6,
+                titre: "Géologie du Lac Tanganyika",
+                auteur: "Dr. Sarah Mwaliko",
+                domaine: "Sciences Naturelles",
+                date: "3 novembre 2025",
+                resume: "Exploration des ressources et formation géologique du Lac Tanganyika."
+            }
+        ];
+
+        // ========== FONCTION AFFICHAGE ARTICLES ==========
+        function afficherArticles() {
+            const container = document.getElementById('articlesContainer');
+            container.innerHTML = '';
+            
+            articles.forEach(article => {
+                const card = document.createElement('div');
+                card.className = 'article-card';
+                card.innerHTML = `
+                    <div class="article-image">📄</div>
+                    <div class="article-content">
+                        <h3>${article.titre}</h3>
+                        <div class="article-meta">
+                            ✍️ Par ${article.auteur}
+                        </div>
+                        <div class="article-meta">
+                            📅 ${article.date} | 🏷️ ${article.domaine}
+                        </div>
+                        <p>${article.resume}</p>
+                        <a href="#" class="read-more">Lire la suite →</a>
+                    </div>
+                `;
+                container.appendChild(card);
+            });
+        }
+
+        // ========== FONCTION SCROLL ==========
+        function scrollToArticles() {
+            document.getElementById('articles').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // ========== GESTION FORMULAIRE ==========
+        document.getElementById('submitForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const titre = document.getElementById('titre').value;
+            const auteur = document.getElementById('auteur').value;
+            const domaine = document.getElementById('domaine').value;
+            const resume = document.getElementById('resume').value;
+            
+            articles.unshift({
+                id: articles.length + 1,
+                titre: titre,
+                auteur: auteur,
+                domaine: domaine,
+                date: new Date().toLocaleDateString('fr-FR'),
+                resume: resume
+            });
+            
+            afficherArticles();
+            this.reset();
+            alert('Article soumis avec succès! Merci pour votre contribution.');
+            document.getElementById('articles').scrollIntoView({ behavior: 'smooth' });
+        });
+
+        // ========== INITIALISATION ==========
+        document.addEventListener('DOMContentLoaded', function() {
+            afficherArticles();
+        });
+
+        // ========== NAVIGATION LISSE ==========
+        document.querySelectorAll('nav a').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                const href = this.getAttribute('href');
+                if (href.startsWith('#')) {
+                    e.preventDefault();
+                    const target = document.querySelector(href);
+                    if (target) {
+                        target.scrollIntoView({ behavior: 'smooth' });
+                    }
+                }
+            });
+        });
+    </script>
+</body>
+</html>
